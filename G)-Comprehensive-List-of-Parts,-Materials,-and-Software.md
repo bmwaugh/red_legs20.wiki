@@ -1,7 +1,16 @@
 Electrical:
+   boards... custom main control board
+   connectors... custom power board
+   battery...
+   motors...
+   sensors...
+   contactor...
+   Emergency stop switch...
 
 Mechanical:
-
+   
 Software:
+   C programming
+   STM32 IDE
 
 Other:
