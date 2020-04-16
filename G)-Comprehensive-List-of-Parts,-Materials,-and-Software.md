@@ -7,8 +7,7 @@ Electrical:
 
    battery... 36 volt, 10 Ah LiMnO2
 
-   motors... six Maxon motors - 
-             two Macon motors - 
+   motors... ten EC-4-pole brushless Maxon motors - 36 volts
 
    sensors... eight foot sensors (part number unknown)
               six digital encoders (part number unknown)
