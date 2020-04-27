@@ -2,6 +2,8 @@
   * [Overview](https://github.com/bmwaugh/red_legs20/wiki/Overview)
     * [Mechanical System](https://github.com/bmwaugh/red_legs20/wiki/Mechanical-System)
     * [Electrical System]()
+      * [Power system](https://github.com/bmwaugh/red_legs20/wiki/Power-System)
+      * [Control board](https://github.com/bmwaugh/red_legs20/wiki/Control-Board)
     * [Firmware](https://github.com/bmwaugh/red_legs20/wiki/Firmware)
   * [Bill of Materials](https://github.com/bmwaugh/red_legs20/wiki/BOMs)
   * [Roadmap](https://github.com/bmwaugh/red_legs20/wiki/Roadmap-&-Improvements)
